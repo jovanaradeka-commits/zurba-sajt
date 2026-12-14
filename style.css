@@ -1,0 +1,420 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #009247;
+    font-family: Georgia, serif;
+    padding: 30px 5%;
+}
+
+header {
+    background-color: #eb1c24;
+    padding: 20px;
+    border-radius: 15px 15px 0 0;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+nav a {
+    text-decoration: none;
+    color: #f8bb15;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+    text-shadow: 3px 3px 5px #723215;
+}
+
+nav h1 {
+    color: #f8bb15;
+    font-size: 38px;
+    font-weight: bold;
+    text-shadow:3px 3px 5px #723215;
+}
+
+.pocetna {
+    min-height: 680px;
+    width: 100%;
+    background-image: url("novogodisnja.jpg");
+    background-size: cover;
+    background-position: center -40%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.tekst {
+    position: absolute;
+    top: 20%;
+    z-index: 3;
+    width: 75%;
+    margin-right: auto;
+    margin-left: 20%;
+}
+
+.tekst h2 {
+    color: #fff4d6;
+    font-size: 43px;
+    text-shadow: 3px 3px 5px #371505;
+}
+
+.tekst-prvi {
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px #1f0c03;
+    position: relative;
+    right: -26.5%;
+}
+
+.tekst-drugi {
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px #1f0c03;
+    position: relative;
+    right: -15%;
+    top: 15px;
+}
+
+.dugme-ponuda {
+    display: inline-block;
+    background-color: #eb1c24;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    box-shadow: 2px 2px 4px #1f0c03;
+    position: relative;
+    right: -24%;
+    top: 55px;
+}
+
+.dugme-ponuda:hover {
+    background-color: #2d459b;
+}
+
+.polaroidi {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+}
+
+.polaroidi img {
+    position: absolute;
+    width: 170px;
+    height: auto;
+    box-shadow: 3px 3px 5px #1f1916;
+}
+
+.prvi {
+    top: 18%;
+    left: 10%;
+    transform: rotate(-12deg);
+}
+
+.drugi {
+    top: 18%;
+    right: 10%;
+    transform: rotate(12deg);
+}
+
+.treci {
+    bottom: 5%;
+    right: 15%;
+    transform: rotate(12deg);
+}
+
+.cetvrti {
+    bottom: 5%;
+    left: 15%;
+    transform: rotate(-12deg);
+}
+
+.pozadina {
+    width: 100%;
+    height: 680px;
+    overflow: hidden;
+    position: relative;
+}
+
+.pozadina > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 30%;
+    display: block;
+}
+
+
+.onama-strana {
+    background-color: #009247;
+}
+
+.onama-uvod {
+    text-align: center;
+    padding: 70px 20px 60px;
+    color: #fff4d6;
+}
+
+.onama-mali-naslov {
+    color: #f8bb15;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.onama-uvod h2 {
+    font-size: 42px;
+    margin-bottom: 20px;
+    color: #fff4d6;
+}
+
+.onama-opis {
+    font-size: 18px;
+    line-height: 1.7;
+    max-width: 750px;
+    margin: 0 auto;
+    color: #f8bb15;
+
+}
+
+.onama-prica {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+    padding: 30px 20px 70px;
+}
+
+.onama-slika img {
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 5px 5px 12px #17452b;
+}
+
+.onama-tekst .onama-mali-naslov {
+    font-size: 27px;
+}
+
+.onama-tekst {
+    color: #fff4d6;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.onama-tekst h3 {
+    color: #f8bb15;
+    font-size: 27px;
+    margin: 25px 0 15px;
+}
+
+.onama-tekst p {
+    margin-bottom: 20px;
+}
+
+
+.ponuda-strana {
+    background-color: #009247;
+}
+
+.naslov-ponude {
+    text-align: center;
+    padding: 60px 20px 40px;
+    color: #fff4d6;
+}
+
+.mali-naslov {
+    color: #f8bb15;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.naslov-ponude h2 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.opis-ponude {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #f8bb15;
+}
+
+.proizvodi {
+    padding: 20px 20px 70px;
+}
+
+.kategorija {
+    color: #f8bb15;
+    font-size: 30px;
+    text-align: center;
+    margin: 35px 0;
+}
+
+.proizvodi-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-bottom: 35px;
+}
+
+.proizvod {
+    background-color: #fff0cf;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 4px 4px 10px #17452b;
+}
+
+.proizvod img {
+    width: 100%;
+    height: 170px;
+    object-fit: contain;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.proizvod h4 {
+    color: #009247;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.proizvod p {
+    color: #493522;
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.cena {
+    display: inline-block;
+    background-color: #eb1c24;
+    color: #fff4d6;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+
+.kontakt-strana {
+    background-color: #009247;
+}
+
+.kontakt-naslov {
+    text-align: center;
+    padding: 60px 20px 45px;
+    color: #fff4d6;
+}
+
+.kontakt-naslov p:first-child {
+    color: #f8bb15;
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.kontakt-naslov h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.kontakt-naslov p:last-child {
+    font-size: 18px;
+}
+
+.kontakt-sadrzaj {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    padding: 20px 20px 70px;
+}
+
+.kontakt-info,
+.kontakt-forma {
+    background-color: #fff0cf;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 4px 4px 10px #17452b;
+}
+
+.kontakt-info h3,
+.kontakt-forma h3 {
+    color: #009247;
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.info-blok {
+    margin-bottom: 25px;
+}
+
+.info-blok h4 {
+    color: #eb1c24;
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.info-blok p {
+    color: #493522;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.kontakt-forma form {
+    display: flex;
+    flex-direction: column;
+}
+
+.kontakt-forma label {
+    color: #493522;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.kontakt-forma input {
+    padding: 12px;
+    border: 2px solid #009247;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    font-family: Georgia, serif;
+    font-size: 15px;
+}
+
+.kontakt-forma textarea {
+    padding: 12px;
+    border: 2px solid #009247;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    font-family: Georgia, serif;
+    font-size: 15px;
+}
+
+.kontakt-forma button {
+    background-color: #eb1c24;
+    color: #fff4d6;
+    border: none;
+    padding: 14px;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.kontakt-forma button:hover {
+    background-color: #2d459b;
+}
